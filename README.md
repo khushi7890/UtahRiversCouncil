@@ -12,7 +12,7 @@ Mobile app, backend, and website widget for [Utah Rivers Council](https://utahri
   </tr>
 </table>
 
-> This is the version of the project and my work on it that I am allowed to make public. The source code is private. If you'd like to see the code or ask about repo access, email me at [email4khushiushah@gmail.com](mailto:email4khushiushah@gmail.com). 
+> This is a case study of the project and my work on it. The source code is private. If you'd like to see the code or ask about repo access, email me at [email4khushiushah@gmail.com](mailto:email4khushiushah@gmail.com). Sharing it depends on Utah Rivers Council's approval.
 
 ## The problem
 
@@ -69,13 +69,36 @@ flowchart LR
 | Notifications | Firebase Cloud Messaging |
 | Hosting | Google Cloud Run, Docker |
 
-## Read more
+## Explore the project
+
+**Start here**
 
 | Page | What's in it |
 | --- | --- |
-| [A walk through the app](docs/walkthrough.md) | From an address to a phone call, screen by screen |
-| [Putting bills in front of the right people](docs/targeting.md) | How URC writes a bill page and chooses its districts |
-| [Engineering notes](docs/engineering.md) | How it's built, problems I worked through, and what's next |
+| [A walk through the app](docs/walkthrough.md) | Every main screen, from signing up to calling a senator |
+| [Timeline](docs/timeline.md) | From the first commit to now |
+
+**The features in depth**
+
+| Page | What's in it |
+| --- | --- |
+| [Finding your legislators](docs/features/legislator-lookup.md) | How an address becomes two people you can call |
+| [Bills and districts](docs/features/bills-and-districts.md) | How the app decides who sees what |
+| [Building a bill page](docs/features/building-a-bill-page.md) | The guide URC staff use to write, target, and publish a bill |
+| [Videos](docs/features/videos.md) | How URC's YouTube series appears in the app |
+| [Accounts and alerts](docs/features/accounts-and-alerts.md) | Sign-up, settings, notifications, and deleting an account |
+| [The website widget](docs/features/website-widget.md) | The same lookup, without the app |
+
+**Engineering**
+
+| Page | What's in it |
+| --- | --- |
+| [How it's built](docs/how-its-built.md) | The app, the backend, and how a request travels between them |
+| [Data model](docs/data-model.md) | What's in the database, and what isn't |
+| [The API](docs/api.md) | Everything the backend can do |
+| [Problems I worked through](docs/problems-solved.md) | The harder parts, and how I handled them |
+| [Running and handing over](docs/running-and-handoff.md) | Hosting, updates, and the guides I wrote for URC |
+| [Status and what's next](docs/status.md) | What works, what's left before launch, and known limits |
 
 ## Where it stands
 
