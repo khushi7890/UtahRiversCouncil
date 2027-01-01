@@ -12,8 +12,7 @@ Mobile app, backend, and website widget for [Utah Rivers Council](https://utahri
   </tr>
 </table>
 
-> This is a case study of the project and my work on it. The source code is private. If you'd like to see the code or ask about repo access, email me at [email4khushiushah@gmail.com](mailto:email4khushiushah@gmail.com). Sharing it depends on Utah Rivers Council's approval.
-
+> This is the work on the project that I am allowed to make public. The source code is private. If you'd like to see the code or ask about repo access, email me at [email4khushiushah@gmail.com](mailto:email4khushiushah@gmail.com).
 ## The problem
 
 Calling your legislator about a bill takes several steps: hear about the bill, understand it, work out which districts you live in, find the right person, and look up their number. Each one is a chance to give up.
